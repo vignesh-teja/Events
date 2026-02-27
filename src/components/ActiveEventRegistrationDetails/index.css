@@ -1,0 +1,54 @@
+/* Write your CSS here */
+
+.registered-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+.registered-image {
+  height: 75px;
+  width: 75px;
+}
+
+.status {
+  font-family: Roboto;
+  font-size: 24px;
+  color: #323f4b;
+  text-align: center;
+}
+
+.registered-closed-image {
+  height: 250px;
+  width: 300px;
+}
+
+.desc {
+  font-family: Roboto;
+  font-size: 20px;
+  color: #475569;
+  text-align: center;
+}
+
+.desc-1 {
+  font-family: Roboto;
+  font-size: 20px;
+  color: #475569;
+  max-width: 400px;
+  text-align: center;
+}
+
+.register-btn {
+  height: 40px;
+  width: 140px;
+  background-color: #0967d2;
+  color: #ffffff;
+  border-radius: 5px;
+  border: 0px;
+  text-align: center;
+  padding: 5px;
+  font-weight: bold;
+  font-size: 18px;
+}
